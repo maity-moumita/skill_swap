@@ -26,6 +26,6 @@ npm run build
 - Exports all locally saved submissions as a CSV file.
 - Allows the user to clear locally saved submissions.
 
-**Storage note:** this is a static website, so submissions are saved only in the browser/device that submits them. They are not sent to a central database and will not automatically appear on another visitor's device. For shared submissions across all visitors, connect a hosted backend/database (for example Supabase or Firebase) and configure its credentials.
+**Storage note:** this is a static website, so submissions are saved only in the browser/device that submits them. They are not sent to a central database and will not automatically appear on another visitor's device.
 
 #
